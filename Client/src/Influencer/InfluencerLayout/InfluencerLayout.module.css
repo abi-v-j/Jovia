@@ -1,0 +1,18 @@
+
+.layout {
+  min-height: 100vh;      /* Full page height */
+  display: flex;
+  flex-direction: column;
+}
+
+.router {
+  flex: 1;                /* Takes remaining space */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Optional footer styling */
+.foot {
+  margin-top: auto;       /* Push footer to bottom */
+}

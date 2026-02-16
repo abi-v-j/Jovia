@@ -1,0 +1,30 @@
+.main{
+     width: 1535px;
+    height: 120px;
+    background-color: rgb(28, 27, 27);
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    box-shadow: 42px -1px 61px 47px rgba(0,0,0,0.75);
+-webkit-box-shadow: 42px -1px 61px 47px rgba(0,0,0,0.75);
+-moz-box-shadow: 42px -1px 61px 47px rgba(0,0,0,0.75);
+}
+.profile{
+    text-decoration: none; 
+    height: 70px;
+    color: rgb(227, 201, 201);
+    /* display: flex;
+    justify-content: flex-end;
+    margin-top: 40px;
+    margin-right: 10px; */
+}
+.product{
+    text-decoration: none; 
+    /* height: 70px; */
+    color: rgb(227, 201, 201);
+    /* margin-bottom: 100px; */
+}
+.name{
+    width: 150px;
+    height: 120px;
+}

@@ -1,0 +1,311 @@
+/* =========================
+   SIDEBAR CONTAINER
+========================= */
+.sidebarContainer {
+  position: fixed;
+  left: 0;
+  top: 72px;
+  width: 280px;
+  height: calc(100vh - 72px);
+
+  background: var(--color-sidebar);
+  border-right: 1px solid var(--color-border);
+  box-shadow: var(--shadow-lg);
+
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+
+  padding: 16px 12px;
+  overflow: hidden;
+}
+
+/* =========================
+   HEADER
+========================= */
+.sidebarHeader {
+  padding: 4px 6px 14px;
+  margin-bottom: 10px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.brandCard {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 12px;
+  border-radius: var(--border-radius-lg);
+  background: var(--color-surface-elevated);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+}
+
+.brandAvatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+
+  display: grid;
+  place-items: center;
+  font-weight: 900;
+  color: var(--color-text-on-primary);
+
+  background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+  box-shadow: var(--shadow-primary);
+}
+
+.brandText {
+  flex: 1;
+  min-width: 0;
+}
+
+.brandTitle {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 900;
+  color: var(--color-text-primary);
+}
+
+.brandSub {
+  margin: 3px 0 0;
+  font-size: 12px;
+  color: var(--color-text-secondary);
+}
+
+/* =========================
+   MENU LIST
+========================= */
+.menuList {
+  list-style: none;
+  padding: 10px 4px;
+  margin: 0;
+  flex: 0.6;
+  overflow-y: auto;
+}
+
+/* scrollbar */
+.menuList::-webkit-scrollbar {
+  width: 10px;
+}
+.menuList::-webkit-scrollbar-thumb {
+  background: rgba(139, 92, 246, 0.25); /* ✅ if you want NO hardcode, remove this line */
+  border-radius: 999px;
+  border: 3px solid transparent;
+  background-clip: content-box;
+}
+
+.menuItem {
+  margin: 8px 0;
+}
+
+/* =========================
+   MENU LINK
+========================= */
+.menuLink {
+  position: relative;
+  width: 85%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 12px 12px;
+  border-radius: 16px;
+  text-decoration: none;
+
+  color: var(--color-text-sidebar);
+  background: transparent;
+
+  border: 1px solid transparent;
+  outline: none;
+  cursor: pointer;
+
+  transition:
+    background var(--transition-speed) var(--transition-easing),
+    box-shadow var(--transition-speed) var(--transition-easing),
+    border-color var(--transition-speed) var(--transition-easing),
+    filter var(--transition-speed) var(--transition-easing);
+}
+
+.menuLink::before {
+  content: "";
+  position: absolute;
+  left: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 4px;
+  height: 18px;
+  border-radius: 999px;
+  background: transparent;
+  opacity: 0;
+  transition: opacity var(--transition-speed) var(--transition-easing),
+    background var(--transition-speed) var(--transition-easing);
+}
+
+.menuIcon {
+  font-size: 20px !important;
+  opacity: 0.95;
+}
+
+.menuLink:hover {
+  background: var(--color-primary-light);
+  border-color: var(--color-input-border);
+  box-shadow: var(--shadow-sm);
+}
+
+.menuLink:hover::before {
+  background: var(--color-primary);
+  opacity: 1;
+}
+
+.menuLink:focus-visible {
+  background: var(--color-primary-light);
+  border-color: var(--color-primary);
+  box-shadow: var(--shadow-primary);
+}
+
+.menuText {
+  font-size: 14px;
+  font-weight: 700;
+  flex: 1;
+}
+
+/* ✅ IMPORTANT for CSS modules */
+.active {
+  background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+  color: var(--color-text-on-primary);
+  border-color: transparent;
+  box-shadow: var(--shadow-primary);
+}
+
+.active .menuIcon {
+  color: var(--color-text-on-primary);
+}
+
+.active::before {
+  background: rgba(255, 255, 255, 0.92);
+  opacity: 1;
+}
+
+.active:hover {
+  box-shadow: var(--shadow-xl);
+  filter: brightness(1.06);
+}
+
+.active::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  pointer-events: none;
+}
+
+.activeDot {
+  width: 9px;
+  height: 9px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.55);
+}
+
+/* =========================
+   DROPDOWN
+========================= */
+.dropdownBtn {
+  background: transparent;
+}
+
+.activeSoft {
+  background: var(--color-primary-light);
+  border-color: var(--color-input-border);
+}
+
+.chev {
+  transition: transform var(--transition-speed) var(--transition-easing);
+}
+
+.chevOpen {
+  transform: rotate(180deg);
+}
+
+.dropdown {
+  margin-top: 8px;
+  padding: 10px 10px;
+  border-radius: 14px;
+
+  background: var(--color-surface-elevated);
+  border: 1px solid var(--color-border);
+
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  overflow: hidden;
+}
+
+.subLink {
+  text-decoration: none;
+  padding: 10px 10px;
+  border-radius: 12px;
+  color: var(--color-text-sidebar);
+  border: 1px solid transparent;
+
+  transition:
+    background var(--transition-speed) var(--transition-easing),
+    border-color var(--transition-speed) var(--transition-easing);
+}
+
+.subLink:hover {
+  background: var(--color-primary-light);
+  border-color: var(--color-input-border);
+}
+
+.subActive {
+  background: var(--color-primary-light);
+  border-color: var(--color-primary);
+  color: var(--color-text-primary);
+}
+
+/* =========================
+   FOOTER
+========================= */
+.sidebarFooter {
+  padding: 12px 8px 6px;
+  border-top: 1px solid var(--color-border);
+}
+
+.sidebarFooter p {
+  margin: 0;
+  font-size: 12px;
+  text-align: center;
+  color: var(--color-text-tertiary);
+}
+
+/* =========================
+   MOBILE OVERLAY
+========================= */
+.overlay {
+  position: fixed;
+  top: 72px;
+  left: 0;
+  right: 0;
+  bottom: 0;
+
+  background: rgba(15, 11, 30, 0.45);
+  backdrop-filter: blur(6px);
+  z-index: 999;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+  .sidebarContainer {
+    top: 64px;
+    height: calc(100vh - 64px);
+  }
+
+  .overlay {
+    top: 64px;
+  }
+}

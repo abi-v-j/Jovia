@@ -1,0 +1,30 @@
+.main{
+    
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    
+}
+.button{
+    
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+}
+.heading{
+    display: flex;
+    justify-content: center;
+    color: rgba(19, 19, 19, 0.84);
+}
+.head{
+    margin-top: 100px;
+   background-color: rgb(104, 97, 97);
+    border: 1px solid rgb(17, 14, 14);
+    width: 500px;
+    height: 400px;
+    border-radius: 10px;
+}
+.sub{
+     width: 495px;
+    height: 20px;
+}

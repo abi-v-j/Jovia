@@ -1,0 +1,58 @@
+.main{
+    width: 1536px;
+    height: 100px;
+    background-color: rgb(78, 74, 74);
+    display: flex;
+}
+.link{
+    color: aliceblue;
+}
+.icon{
+    text-decoration: none; 
+    height: 70px;
+    color: rgb(227, 201, 201);
+    display: flex;
+    margin-bottom: 20px;
+    margin-top: 25px;
+    /* align-items: center;
+    justify-content: center; */
+    /* margin-top: 30px; */
+}
+
+.login{
+    text-decoration: none; 
+    height: 70px;
+    color: rgb(227, 201, 201);
+    /* margin-top: 100px; */
+}
+/* .icon2{
+    text-decoration: none;
+    color: rgb(227, 201, 201);
+    display: flex;
+    height: 70px;
+    align-items: center;
+     */
+/* } */
+.name{
+    width: 200px;
+    height: 100px;
+}
+.loicon{
+    display: flex;
+    margin-bottom: 20px;
+    margin-left: 100px;
+}
+.profile{
+    text-decoration: none; 
+    height: 70px;
+    color: rgb(227, 201, 201);
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 40px;
+    margin-right: 100px;
+}
+.drop{
+    display: flex;
+    color: aliceblue;
+    flex-flow: column;
+}

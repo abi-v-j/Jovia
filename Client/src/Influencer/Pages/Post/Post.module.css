@@ -1,0 +1,41 @@
+.main{
+    
+    display: flex;
+    justify-content: center;
+    align-content: center;
+}
+.head{
+    margin-top: 100px;
+   background-color: hsla(0, 3%, 6%, 0.933);
+    border: 1px solid rgb(11, 10, 10);
+    width: 300px;
+    height: 350px;
+    border-radius: 10px;
+}
+.sub{
+     width: 294px;
+    height: 20px;
+}
+.sub1{
+    width: 294px;
+    height: 80px;
+}
+.heading{
+    display: flex;
+    justify-content: center;
+    color: rgba(236, 223, 223, 0.918);
+}
+.button{
+    
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+}
+.g{
+  
+    gap: 10px;
+    margin-top: 10px;
+}
+.n{
+    color: rgb(212, 220, 220);
+}

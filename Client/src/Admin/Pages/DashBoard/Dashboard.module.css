@@ -1,0 +1,15 @@
+.main{
+    width: 500px;
+    height: 400px;
+    background-color: rgb(198, 220, 173);
+}
+.main1{
+     width: 500px;
+    height: 400px;
+    background-color: rgb(198, 220, 173);
+    
+}
+.h{
+    display: flex;
+    gap: 10px;
+}
